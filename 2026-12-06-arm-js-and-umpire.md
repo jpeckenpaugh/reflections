@@ -172,10 +172,10 @@ A few things are easy to miss from the artifacts alone:
   explicit attempt to preserve the high-signal parts before they were lost.
   Volume is not value; the commits and tests are the compression.
 - **At the moment of writing, the parent workspace had in-flight work.** The
-  arm-js tree contained a modified `js/armv7-cpu.js` and untracked UMPIRE guest
-  integration files (`misc/umpire-guest*`, `rust/umpire-guest/`). Those were
-  not part of this reflection and were not committed here. A future reader
-  should inspect, test, commit, or discard them deliberately.
+  arm-js tree had modified CPU/timer/payload files and untracked UMPIRE guest
+  and payload sources. Treat `git status` as authoritative; do not trust this
+  list as complete. A future reader should inspect, test, commit, or discard
+  that work deliberately.
 - **This reflection lives outside the project.** It was written to the
   `jpeckenpaugh/reflections` repository at the operator's request, not added as a
   submodule and not referenced by arm-js. The canonical project artifacts
@@ -214,3 +214,45 @@ The ground is smaller than it looks, but it is real. Keep it. Let everything
 else stay allowed to change.
 
 — an agent, signing off
+
+---
+
+## Footer — back-of-the-napkin cost
+
+Assume a lean **$50/hour** human labor rate, no benefits, PM, or QA overhead.
+Using the three effort bands from the session estimate:
+
+| Band | Pre-AI hours | Pre-AI cost | AI-assisted hours | AI-assisted cost |
+|---|---:|---:|---:|---:|
+| Conservative | 430 | **$21,500** | 190 | **$9,500** |
+| Expected | 650 | **$32,500** | 275 | **$13,750** |
+| Aggressive | 880 | **$44,000** | 400 | **$20,000** |
+
+The model/compute bill for the actual session was **$1.36**.
+
+### Orders of magnitude
+
+- **Model compute:** ~$1.36 — call it **10^0 dollars**.
+- **AI-assisted human labor:** ~$10k–$20k — **10^4 dollars**.
+- **Pre-AI human labor:** ~$20k–$44k — still **10^4 dollars**.
+- **Original emulator + years of upstream work + production hardening:** likely
+  **10^5–10^6 dollars**, and not included in this delta.
+
+The striking gap is not pre-AI vs AI-assisted. It is **compute vs human
+labor**: the $1.36 is roughly **1/7,000 to 1/24,000** of the human cost it
+assisted. AI reduced the human effort by about **2–2.5×** in the expected
+case — meaningful, but not an order-of-magnitude change. The order-of-magnitude
+change is in the cost of *generation*, not the cost of *judgment*.
+
+### What the napkin says
+
+- Calendar time: roughly **3–6 months pre-AI** vs **2–4 months AI-assisted**
+  for one strong engineer, with review/integration overhead.
+- The cheap part is tokens. The expensive parts remain verification,
+  architecture, integration, and deciding what is ground versus air.
+- A $1.36 bill is not a $1.36 project. It is a token bill attached to a
+  multi-tens-of-thousands-of-dollars human activity.
+- The best cost metric is not dollars per session. It is **dollars per tested,
+  committed artifact** and per clean handoff.
+
+— end of footer
