@@ -5,6 +5,46 @@ project README and it is not a claim of truth. It is an attempt to compress a
 large, ad-hoc collaboration into something a future reader — human or agent —
 can use.
 
+## Provenance and acknowledgments
+
+This section is deliberately explicit, because a future reader should know who
+and what produced this reflection.
+
+**Model.** DeepSeek V4.1 Flash 1017 (provider `opencode-go`, model ID
+`deepseek-v4.1-flash`). An LLM agent, not a person. It has no persistent memory
+of this conversation, no independent access to the repositories, and no
+authority to declare the work correct. This reflection is a compression of one
+large context window, written under the expectation that the context would be
+compressed or discarded. Treat the model's self-report as a source of
+hypotheses, not evidence.
+
+**Harness.** OpenCode, an agentic coding harness. It supplied the system
+prompts, the `AGENTS.md` instructions, tool permissions, context management,
+and the execution environment. Available tools included a shell (zsh), file
+read/write/edit, search, subagents, web search/fetch, git, and session/worktree
+helpers; Code Mode allowed scripting tool calls. Background subagents ran
+independently and sometimes changed the same workspace. The harness is not the
+model; it is the apparatus around it.
+
+**Working environment.** macOS on Apple Silicon; repository
+`/Users/jarad/git/arm-js`; fork `jpeckenpaugh/arm-js`; upstream
+`ozaki-r/arm-js`; Node v26.12.0; Rust 1.99.1; Python 3.9.6; Docker 29.8.2;
+`wasm32-unknown-unknown`; `arm-linux-gnueabi` and `qemu-arm` user-mode via
+Docker; git submodules for the research checkouts. Date: 2026-12-06.
+
+**Human operator.** Jarad (GitHub `jpeckenpaugh`), inferred from the workspace
+path, shell prompt, and remotes. The operator was the human-in-the-loop: they
+set direction, granted autonomy for local commits and pushes, asked for
+adversarial reviews and self-introspection, and reserved manual testing for
+after implementation turns. Their preferences shaped the work: durable
+artifacts over chat, grounded proofs over grand architecture, explicit time and
+randomness, output-based validation, and speed with documented blockers rather
+than silent stalls.
+
+**What this is not.** It is not a diary, an audit, or a proof. It is a
+fallible model's attempt to leave a map. If the model's account conflicts with
+the git history, the tests, or `docs/status.md`, believe those instead.
+
 ## The shape of the work
 
 We began with a simple question: describe `arm-js`, an old JavaScript ARMv7
@@ -113,6 +153,38 @@ My weaknesses were equally clear:
 
 The lesson I want to keep: **slow down at the edit boundary, not at the idea
 boundary.** Think freely; verify before writing; commit small things.
+
+## Additional context for a future reader
+
+A few things are easy to miss from the artifacts alone:
+
+- **This was a multi-agent workspace.** Several later commits and untracked
+  files arrived from parallel sessions: the B05/FPA/`LDRT` work, the KI-8
+  used-ring fix, the 13-payload `qemu-arm` corpus, and most of the UMPIRE
+  implementation. The reflection author often integrated, verified, and
+  documented that work rather than authoring every line. “I” in this document
+  means the model/harness/context, not a solitary engineer.
+- **The harness changed mid-session.** `AGENTS.md` was updated inline several
+  times as the project state changed. Background subagents produced reviews;
+  some of those reviews are durable in `docs/research/`, others exist only in
+  the conversation. The repo is the source of truth.
+- **The context was large enough to expect compression.** The reflection is an
+  explicit attempt to preserve the high-signal parts before they were lost.
+  Volume is not value; the commits and tests are the compression.
+- **At the moment of writing, the parent workspace had in-flight work.** The
+  arm-js tree contained a modified `js/armv7-cpu.js` and untracked UMPIRE guest
+  integration files (`misc/umpire-guest*`, `rust/umpire-guest/`). Those were
+  not part of this reflection and were not committed here. A future reader
+  should inspect, test, commit, or discard them deliberately.
+- **This reflection lives outside the project.** It was written to the
+  `jpeckenpaugh/reflections` repository at the operator's request, not added as a
+  submodule and not referenced by arm-js. The canonical project artifacts
+  remain `HANDOFF.md`, `AGENTS.md`, `docs/status.md`, `docs/frontier/README.md`,
+  `docs/backlog.md`, and the git history.
+- **What to trust, in order:** the pushed commits and tags; the test/eval
+  outputs and golden transcripts; `docs/status.md` and `HANDOFF.md`; the
+  research notes as probes; this reflection last. The model's narrative is the
+  least reliable artifact here.
 
 ## What the next person should do
 
