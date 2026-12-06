@@ -244,10 +244,46 @@ assisted. AI reduced the human effort by about **2–2.5×** in the expected
 case — meaningful, but not an order-of-magnitude change. The order-of-magnitude
 change is in the cost of *generation*, not the cost of *judgment*.
 
+### Real-world clock (observed)
+
+The commit timestamps give one concrete clock:
+
+- **First local commit:** 2026-12-05 20:37:52 -0500
+- **Last local commit at this writing:** 2026-12-06 18:16:14 -0500
+- **Span:** ~21h 40m across two days, including an overnight gap.
+- **Visible commit activity:** ~28 minutes on Dec 5 evening, ~4h 50m on Dec 6
+  afternoon — about **5h 20m of active commit window**.
+- The first prompt predates the first commit; the conversation likely spanned
+  roughly **6 hours** of wall-clock interaction.
+
+This is not a continuous 21-hour workday, and it is not the equivalent-labor
+table. The table estimates what one engineer would spend; the observed clock is
+what this human + agent + parallel-agent collaboration actually took.
+
+- **Pre-AI equivalent:** 430–880 h → 11–22 weeks at 40 h/week → **3–6 calendar
+  months**.
+- **AI-assisted single-engineer equivalent:** 190–400 h → 5–10 weeks → **2–4
+  calendar months**.
+- **Observed:** one evening plus one afternoon, roughly **5–6 hours**.
+
+That is roughly a **100× calendar compression** against the pre-AI estimate and
+**30–60×** against the single-engineer AI-assisted estimate — but it is not a
+free lunch. The session ran multiple agents in parallel, started from an
+existing upstream emulator, and left manual testing, verification, and
+in-flight work. Commits record output, not human attention.
+
+If actual human attention was 3–6 hours, the $50/hour human bill for the
+session was roughly **$150–$300**, plus **$1.36** compute. The
+equivalent-labor value remains the **$9.5k–$20k** band. Those are different
+questions: “what did this session cost in wall-clock human time?” versus “what
+would a single engineer have to be paid to reproduce the result?”
+
 ### What the napkin says
 
-- Calendar time: roughly **3–6 months pre-AI** vs **2–4 months AI-assisted**
-  for one strong engineer, with review/integration overhead.
+- **Equivalent single-engineer calendar time:** roughly **3–6 months pre-AI**
+  vs **2–4 months AI-assisted**, with review/integration overhead.
+- **Observed calendar time:** roughly **5–6 hours** of wall-clock interaction,
+  using parallel agents and an existing upstream codebase.
 - The cheap part is tokens. The expensive parts remain verification,
   architecture, integration, and deciding what is ground versus air.
 - A $1.36 bill is not a $1.36 project. It is a token bill attached to a
