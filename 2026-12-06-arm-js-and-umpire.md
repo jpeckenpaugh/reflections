@@ -84,6 +84,42 @@ The durable ground is smaller than the conversation, which is healthy.
 
 Those are the things I would stand on.
 
+## Source map — where the claims live
+
+Durable state at the time of writing: arm-js `master` is at
+[`10faac1`](https://github.com/jpeckenpaugh/arm-js/commit/10faac1dbee67372d12ea3924ff2cad1cf847feb)
+on the remote; UMPIRE `main` is at
+[`f52e235`](https://github.com/jpeckenpaugh/umpire-livive-net/commit/f52e2356181b9543fe53831edb35513624ac636b).
+The local working tree may be ahead of these commits; the links below are the
+ones that resolved at the time of writing.
+
+| Claim | Reference artifact |
+|---|---|
+| Fork and upstream | [jpeckenpaugh/arm-js](https://github.com/jpeckenpaugh/arm-js) · [ozaki-r/arm-js](https://github.com/ozaki-r/arm-js) |
+| Headless harness, Rust 9P engine, wasm bridge | [`00aee12`](https://github.com/jpeckenpaugh/arm-js/commit/00aee12) · [`misc/headless.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/misc/headless.js) · [`rust/arm9p`](https://github.com/jpeckenpaugh/arm-js/tree/master/rust/arm9p) · [`rust/arm9p-wasm`](https://github.com/jpeckenpaugh/arm-js/tree/master/rust/arm9p-wasm) |
+| Eval suite, forensics, trace, coverage | [`3f76b13`](https://github.com/jpeckenpaugh/arm-js/commit/3f76b13) · [`docs/eval.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/eval.md) · [`eval/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/eval/README.md) |
+| Virtio descriptor-chain correction | [`4148bdd`](https://github.com/jpeckenpaugh/arm-js/commit/4148bdd) · [`js/virtio.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/js/virtio.js) |
+| FPA/NWFPE + `LDRT` sleep fix | [`a3de1fe`](https://github.com/jpeckenpaugh/arm-js/commit/a3de1fe) · [`KI-1`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/known-issues.md) · [`ki1 result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-ki1-sleep-fixed.md) |
+| Free-running SP804 / deterministic time | [`d37ecda`](https://github.com/jpeckenpaugh/arm-js/commit/d37ecda) · [`b05 result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-b05-free-running-clock.md) |
+| Used-ring wrap / KI-8 | [`15b85e5`](https://github.com/jpeckenpaugh/arm-js/commit/15b85e5) · [`virtio-usedring-test.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/misc/virtio-usedring-test.js) |
+| 13-payload ARM payload/qemu differential + CPU fixes | [`884cd0e`](https://github.com/jpeckenpaugh/arm-js/commit/884cd0e) · [`1ac74d2`](https://github.com/jpeckenpaugh/arm-js/commit/1ac74d2) · [`b10 result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-b10-payload-corpus.md) |
+| UMPIRE RPS-0 implementation / ABI v2 | arm-js pointer [`54ef3dd`](https://github.com/jpeckenpaugh/arm-js/commit/54ef3dd) · UMPIRE [`f52e235`](https://github.com/jpeckenpaugh/umpire-livive-net/commit/f52e2356181b9543fe53831edb35513624ac636b) · [`ABI.md`](https://github.com/jpeckenpaugh/umpire-livive-net/blob/main/docs/ABI.md) · [`JOURNAL.md`](https://github.com/jpeckenpaugh/umpire-livive-net/blob/main/docs/JOURNAL.md) |
+| Frontier map / research notes | [`b5c075d`](https://github.com/jpeckenpaugh/arm-js/commit/b5c075d) · [`docs/frontier`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/frontier/README.md) |
+| Handoff / last-day manual | [`372e7b8`](https://github.com/jpeckenpaugh/arm-js/commit/372e7b8) · [`HANDOFF.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/HANDOFF.md) |
+| Holistic README / heritage framing | [`36a1c1e`](https://github.com/jpeckenpaugh/arm-js/commit/36a1c1e) · [`README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/README.md) |
+| Checkpoints | [`checkpoint-2026-12-06`](https://github.com/jpeckenpaugh/arm-js/tree/checkpoint-2026-12-06) · [`handoff-2026-12-06`](https://github.com/jpeckenpaugh/arm-js/tree/handoff-2026-12-06) |
+
+### Submodule pins
+
+| Repo | Pinned commit |
+|---|---|
+| [wasm-fb-livive-net](https://github.com/jpeckenpaugh/wasm-fb-livive-net) | `f9bdfa3` |
+| [lodolite-livive-net](https://github.com/jpeckenpaugh/lodolite-livive-net) | `273399f` |
+| [tiny-rs-livive-net](https://github.com/jpeckenpaugh/tiny-rs-livive-net) | `29f259a` |
+| [jpeckenpaugh.github.io](https://github.com/jpeckenpaugh/jpeckenpaugh.github.io) | `1b676e5` |
+| [llw-livive-net](https://github.com/jpeckenpaugh/llw-livive-net) | `460efb6` |
+| [umpire-livive-net](https://github.com/jpeckenpaugh/umpire-livive-net) | `f52e235` |
+
 ## What remained air
 
 Almost everything that sounded grand was still air:
