@@ -54,7 +54,7 @@ At the time this README was written:
 
 | Artifact | Current durable head |
 |---|---|
-| [arm-js](https://github.com/jpeckenpaugh/arm-js) | `master` at [`e8b0f77`](https://github.com/jpeckenpaugh/arm-js/commit/e8b0f779a147f56d499ce70f6e23e2334af25b71) |
+| [arm-js](https://github.com/jpeckenpaugh/arm-js) | `main` at [`6895e13`](https://github.com/jpeckenpaugh/arm-js/commit/6895e13e1c9b44c50956d11b98271c1f74f4e81d) |
 | [UMPIRE](https://github.com/jpeckenpaugh/umpire-livive-net) | `main` at [`5637e18`](https://github.com/jpeckenpaugh/umpire-livive-net/commit/5637e18b784f3678a713e495674c188d8f0a7160) |
 | This repository | the commit containing this README; parent `3a13af7` |
 
@@ -69,6 +69,10 @@ Current headline evidence:
   `HEADLESS_DETERMINISTIC_TIME=1`; host wall duration is not claimed identical.
 - Guest UMPIRE clients: canonical JSONL and interactive menu clients run under
   `qemu-arm` and in the guest against the real `umpire-core`.
+
+The arm-js fork branch was renamed `master` → `main` after the three accounts
+were written. The historical accounts preserve the old name; current references
+here use `main`. Commit hashes remain the durable anchors.
 
 These counts are a snapshot, not a permanent contract. Run the gates below.
 
@@ -100,19 +104,19 @@ healthy.
 
 | Claim | Reference artifact |
 |---|---|
-| Headless harness, Rust 9P engine, wasm bridge | [`00aee12`](https://github.com/jpeckenpaugh/arm-js/commit/00aee12) · [`misc/headless.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/misc/headless.js) · [`rust/arm9p`](https://github.com/jpeckenpaugh/arm-js/tree/master/rust/arm9p) · [`rust/arm9p-wasm`](https://github.com/jpeckenpaugh/arm-js/tree/master/rust/arm9p-wasm) |
-| Eval suite, forensics, trace, coverage | [`3f76b13`](https://github.com/jpeckenpaugh/arm-js/commit/3f76b13) · [`docs/eval.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/eval.md) · [`eval/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/eval/README.md) |
-| Virtio descriptor-chain correction | [`4148bdd`](https://github.com/jpeckenpaugh/arm-js/commit/4148bdd) · [`js/virtio.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/js/virtio.js) |
-| Used-ring wrap / KI-8 | [`15b85e5`](https://github.com/jpeckenpaugh/arm-js/commit/15b85e5) · [`misc/virtio-usedring-test.js`](https://github.com/jpeckenpaugh/arm-js/blob/master/misc/virtio-usedring-test.js) · [`journal`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/journal/2026-12-06-ki8-used-ring-wrap.md) |
-| FPA/NWFPE + `LDRT` sleep fix / KI-1 | [`a3de1fe`](https://github.com/jpeckenpaugh/arm-js/commit/a3de1fe) · [`KI-1`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/known-issues.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-ki1-sleep-fixed.md) |
-| Free-running SP804 and deterministic time | [`d37ecda`](https://github.com/jpeckenpaugh/arm-js/commit/d37ecda) · [`e5e1630`](https://github.com/jpeckenpaugh/arm-js/commit/e5e1630) · [`ADR 0007`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/decisions/0007-guest-time-model.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-b05-free-running-clock.md) |
-| 15-payload ARM / `qemu-arm` differential | [`884cd0e`](https://github.com/jpeckenpaugh/arm-js/commit/884cd0e) · [`1ac74d2`](https://github.com/jpeckenpaugh/arm-js/commit/1ac74d2) · [`164cef1`](https://github.com/jpeckenpaugh/arm-js/commit/164cef1) · [`ADR 0008`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/decisions/0008-cpu-differential-corpus.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-b10-payload-corpus.md) |
-| UMPIRE guest clients | [`5af1867`](https://github.com/jpeckenpaugh/arm-js/commit/5af1867) · [`79390fd`](https://github.com/jpeckenpaugh/arm-js/commit/79390fd) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-umpire-guest-client.md) |
-| Reproducible scenario Makefile | [`ce2e6c5`](https://github.com/jpeckenpaugh/arm-js/commit/ce2e6c5) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/results/2026-12-06-reproducibility-makefile.md) · [`Makefile`](https://github.com/jpeckenpaugh/arm-js/blob/master/Makefile) |
-| Frontier map / research notes | [`b5c075d`](https://github.com/jpeckenpaugh/arm-js/commit/b5c075d) · [`docs/frontier`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/frontier/README.md) |
-| Handoff / last-day manual | [`372e7b8`](https://github.com/jpeckenpaugh/arm-js/commit/372e7b8) · [`HANDOFF.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/HANDOFF.md) |
-| Holistic README / heritage framing | [`36a1c1e`](https://github.com/jpeckenpaugh/arm-js/commit/36a1c1e) · [`README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/README.md) |
-| Final docs/status refresh | [`e8b0f77`](https://github.com/jpeckenpaugh/arm-js/commit/e8b0f779a147f56d499ce70f6e23e2334af25b71) · [`docs/status.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/status.md) |
+| Headless harness, Rust 9P engine, wasm bridge | [`00aee12`](https://github.com/jpeckenpaugh/arm-js/commit/00aee12) · [`misc/headless.js`](https://github.com/jpeckenpaugh/arm-js/blob/main/misc/headless.js) · [`rust/arm9p`](https://github.com/jpeckenpaugh/arm-js/tree/main/rust/arm9p) · [`rust/arm9p-wasm`](https://github.com/jpeckenpaugh/arm-js/tree/main/rust/arm9p-wasm) |
+| Eval suite, forensics, trace, coverage | [`3f76b13`](https://github.com/jpeckenpaugh/arm-js/commit/3f76b13) · [`docs/eval.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/eval.md) · [`eval/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/eval/README.md) |
+| Virtio descriptor-chain correction | [`4148bdd`](https://github.com/jpeckenpaugh/arm-js/commit/4148bdd) · [`js/virtio.js`](https://github.com/jpeckenpaugh/arm-js/blob/main/js/virtio.js) |
+| Used-ring wrap / KI-8 | [`15b85e5`](https://github.com/jpeckenpaugh/arm-js/commit/15b85e5) · [`misc/virtio-usedring-test.js`](https://github.com/jpeckenpaugh/arm-js/blob/main/misc/virtio-usedring-test.js) · [`journal`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/journal/2026-12-06-ki8-used-ring-wrap.md) |
+| FPA/NWFPE + `LDRT` sleep fix / KI-1 | [`a3de1fe`](https://github.com/jpeckenpaugh/arm-js/commit/a3de1fe) · [`KI-1`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/known-issues.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/results/2026-12-06-ki1-sleep-fixed.md) |
+| Free-running SP804 and deterministic time | [`d37ecda`](https://github.com/jpeckenpaugh/arm-js/commit/d37ecda) · [`e5e1630`](https://github.com/jpeckenpaugh/arm-js/commit/e5e1630) · [`ADR 0007`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/decisions/0007-guest-time-model.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/results/2026-12-06-b05-free-running-clock.md) |
+| 15-payload ARM / `qemu-arm` differential | [`884cd0e`](https://github.com/jpeckenpaugh/arm-js/commit/884cd0e) · [`1ac74d2`](https://github.com/jpeckenpaugh/arm-js/commit/1ac74d2) · [`164cef1`](https://github.com/jpeckenpaugh/arm-js/commit/164cef1) · [`ADR 0008`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/decisions/0008-cpu-differential-corpus.md) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/results/2026-12-06-b10-payload-corpus.md) |
+| UMPIRE guest clients | [`5af1867`](https://github.com/jpeckenpaugh/arm-js/commit/5af1867) · [`79390fd`](https://github.com/jpeckenpaugh/arm-js/commit/79390fd) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/results/2026-12-06-umpire-guest-client.md) |
+| Reproducible scenario Makefile | [`ce2e6c5`](https://github.com/jpeckenpaugh/arm-js/commit/ce2e6c5) · [`result`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/results/2026-12-06-reproducibility-makefile.md) · [`Makefile`](https://github.com/jpeckenpaugh/arm-js/blob/main/Makefile) |
+| Frontier map / research notes | [`b5c075d`](https://github.com/jpeckenpaugh/arm-js/commit/b5c075d) · [`docs/frontier`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/frontier/README.md) |
+| Handoff / last-day manual | [`372e7b8`](https://github.com/jpeckenpaugh/arm-js/commit/372e7b8) · [`HANDOFF.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/HANDOFF.md) |
+| Holistic README / heritage framing | [`36a1c1e`](https://github.com/jpeckenpaugh/arm-js/commit/36a1c1e) · [`README.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/README.md) |
+| Final docs/status refresh | [`e8b0f77`](https://github.com/jpeckenpaugh/arm-js/commit/e8b0f779a147f56d499ce70f6e23e2334af25b71) · [`docs/status.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/status.md) |
 | Checkpoints | [`checkpoint-2026-12-06`](https://github.com/jpeckenpaugh/arm-js/tree/checkpoint-2026-12-06) · [`handoff-2026-12-06`](https://github.com/jpeckenpaugh/arm-js/tree/handoff-2026-12-06) |
 
 ### UMPIRE claims and artifacts
@@ -145,18 +149,18 @@ UI contracts, and terminal behavior.
 
 ### Durable docs in arm-js
 
-- [`HANDOFF.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/HANDOFF.md)
-- [`AGENTS.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/AGENTS.md)
-- [`docs/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/README.md)
-- [`docs/status.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/status.md)
-- [`docs/backlog.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/backlog.md)
-- [`docs/known-issues.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/known-issues.md)
-- [`docs/eval.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/eval.md)
-- [`docs/architecture.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/architecture.md)
-- [`docs/frontier/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/master/docs/frontier/README.md)
-- [`docs/decisions/`](https://github.com/jpeckenpaugh/arm-js/tree/master/docs/decisions)
-- [`docs/results/`](https://github.com/jpeckenpaugh/arm-js/tree/master/docs/results)
-- [`docs/journal/`](https://github.com/jpeckenpaugh/arm-js/tree/master/docs/journal)
+- [`HANDOFF.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/HANDOFF.md)
+- [`AGENTS.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/AGENTS.md)
+- [`docs/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/README.md)
+- [`docs/status.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/status.md)
+- [`docs/backlog.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/backlog.md)
+- [`docs/known-issues.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/known-issues.md)
+- [`docs/eval.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/eval.md)
+- [`docs/architecture.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/architecture.md)
+- [`docs/frontier/README.md`](https://github.com/jpeckenpaugh/arm-js/blob/main/docs/frontier/README.md)
+- [`docs/decisions/`](https://github.com/jpeckenpaugh/arm-js/tree/main/docs/decisions)
+- [`docs/results/`](https://github.com/jpeckenpaugh/arm-js/tree/main/docs/results)
+- [`docs/journal/`](https://github.com/jpeckenpaugh/arm-js/tree/main/docs/journal)
 
 ## How to verify
 
@@ -192,7 +196,7 @@ Later accounts correct earlier ones. The main corrections:
 
 | Earlier claim | Current state |
 |---|---|
-| arm-js `10faac1` | `e8b0f77` |
+| arm-js `10faac1` | `e8b0f77`; branch now `main` at `6895e13` |
 | UMPIRE `f52e235` | `5637e18` |
 | 13 payloads | 15 payloads, 15/15 |
 | 26/26 conformance | 28/28 |
