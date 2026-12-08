@@ -1,0 +1,9 @@
+[project]
+name = "reflections"
+description = "Cumulative multi-agent record of the 2026-12-06 arm-js / UMPIRE collaboration"
+docs_dir = "docs"
+accounts = [
+  "2026-12-06-arm-js-and-umpire.md",
+  "2026-12-06-arm-js-and-umpire-later-session.md",
+  "2026-12-06-arm-js-and-umpire-authority-session.md",
+]

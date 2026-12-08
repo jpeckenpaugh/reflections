@@ -1,0 +1,7 @@
+services:
+  reflections-check:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/workspace
